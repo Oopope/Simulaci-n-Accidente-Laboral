@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://da708ox4nsfba"]
+
+[ext_resource type="Texture2D" uid="uid://bjx07iwtchbgm" path="res://as.webp" id="1_im5be"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_g1qig"]
+
+[resource]
+albedo_texture = ExtResource("1_im5be")
+metallic = 1.0
+metallic_texture = SubResource("ImageTexture_g1qig")
+uv1_scale = Vector3(2, 1, 2)
+uv2_triplanar = true

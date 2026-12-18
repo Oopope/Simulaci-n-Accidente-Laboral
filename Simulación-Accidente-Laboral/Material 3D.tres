@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://hqovcooprh1s"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_g1qig"]
+
+[resource]
+metallic = 1.0
+metallic_texture = SubResource("ImageTexture_g1qig")
+uv1_triplanar = true
+uv2_triplanar = true

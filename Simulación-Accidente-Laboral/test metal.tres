@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://yt7rtdup8u26"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_tk6i1"]
+load_path = "res://.godot/imported/Metal.png-6e46c05690e93a4b3f7f5c6024e4ff34.s3tc.ctex"
+
+[sub_resource type="ImageTexture" id="ImageTexture_g1qig"]
+
+[resource]
+albedo_texture = SubResource("CompressedTexture2D_tk6i1")
+metallic = 1.0
+metallic_specular = 0.0
+metallic_texture = SubResource("ImageTexture_g1qig")
+emission_energy_multiplier = 0.0
+uv1_scale = Vector3(3, 5, 1)
